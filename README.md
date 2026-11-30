@@ -14,13 +14,13 @@ x install lnav
 
 ## Code insight
 
-Total: **552,888** lines of code across **1026** files in the top 5 languages.
+Total: **554,454** lines of code across **1027** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Cpp | 267,310 | 13,983 | 21,317 | 284 |
-| CHeader | 93,653 | 17,120 | 15,409 | 123 |
-| CppHeader | 85,212 | 21,430 | 15,571 | 330 |
+| Cpp | 268,219 | 14,233 | 21,430 | 284 |
+| CHeader | 93,668 | 17,122 | 15,412 | 123 |
+| CppHeader | 85,556 | 21,643 | 15,655 | 331 |
 | C | 38,588 | 5,440 | 3,320 | 94 |
 | Json | 27,553 | 0 | 1 | 195 |
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.15.0-beta1` (2026-09-05)
-- **Last commit**: 2026-11-28
+- **Last commit**: 2026-11-30
 - **Assets in release**: 7
 
 ## Popularity
 
-- **Stars**: 10,833 · **Forks**: 419 · **Open issues**: 1,283 · **Contributors**: 79
+- **Stars**: 10,834 · **Forks**: 419 · **Open issues**: 1,283 · **Contributors**: 79
 
 ## Totals (cumulative)
 
-- **Releases**: 75 · **Merged PRs**: 276 · **Open PRs**: 12 · **Closed issues**: 998 · **Open issues**: 285 · **Commits**: 4971
+- **Releases**: 75 · **Merged PRs**: 276 · **Open PRs**: 12 · **Closed issues**: 998 · **Open issues**: 285 · **Commits**: 4974
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 0 | 1 | 1 | 0 | 2 | 30 |
-| last60d | 2026-09-30 | 0 | 7 | 3 | 2 | 4 | 84 |
-| 90d | 2026-08-31 | 2 | 8 | 3 | 3 | 9 | 131 |
-| last180d | 2026-06-02 | 2 | 11 | 4 | 17 | 30 | 169 |
-| 360d | 2025-12-04 | 8 | 24 | 5 | 47 | 75 | 448 |
-| last720d | 2024-12-09 | 28 | 55 | 7 | 177 | 134 | 1462 |
+| 30d | 2026-10-31 | 0 | 1 | 1 | 0 | 2 | 33 |
+| last60d | 2026-10-01 | 0 | 7 | 3 | 2 | 4 | 87 |
+| 90d | 2026-09-01 | 2 | 8 | 3 | 3 | 9 | 134 |
+| last180d | 2026-06-03 | 2 | 11 | 4 | 17 | 29 | 172 |
+| 360d | 2025-12-05 | 8 | 24 | 5 | 47 | 75 | 451 |
+| last720d | 2024-12-10 | 28 | 55 | 7 | 177 | 134 | 1465 |
 
 ## Release assets
 
@@ -77,25 +77,6 @@ Lowest-scoring checks:
 | [lnav-0.14.1.tar.bz2](https://github.com/tstack/lnav/releases/download/v0.14.1/lnav-0.14.1.tar.bz2) | 3.8 MiB | `other` |
 | [lnav-0.14.1.tar.gz](https://github.com/tstack/lnav/releases/download/v0.14.1/lnav-0.14.1.tar.gz) | 4.6 MiB | `native/unknown` |
 
-## Distribution status
-
-Reported by **106** distros on [repology.org](https://repology.org/project/lnav). **22** are ✅ on the latest upstream release, **80** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `0.13.2` | ⚠️ outdated |
-| Debian 14 | `0.13.2` | ⚠️ outdated |
-| Debian 13 | `0.12.4` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `0.13.2` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `0.11.2` | ⚠️ outdated |
-| Arch | `0.14.1` | ✅ latest |
-| Homebrew | `0.14.1` | ✅ latest |
-| Fedora rawhide | `0.14.1` | ✅ latest |
-| Nix unstable | `0.14.1` | ✅ latest |
-| Void | `0.14.1` | ✅ latest |
-| Alpine edge | `0.14.1` | ✅ latest |
-| openSUSE Tumbleweed | `0.14.1` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for lnav lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `lnav` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -105,4 +86,4 @@ Install metadata for lnav lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T09:12:30Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T11:09:11Z._
