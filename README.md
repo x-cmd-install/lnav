@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 10,834 · **Forks**: 420 · **Open issues**: 1,284 · **Contributors**: 79
+- **Stars**: 10,837 · **Forks**: 420 · **Open issues**: 1,284 · **Contributors**: 79
 
 ## Totals (cumulative)
 
-- **Releases**: 75 · **Merged PRs**: 276 · **Open PRs**: 14 · **Closed issues**: 998 · **Open issues**: 286 · **Commits**: 4978
+- **Releases**: 75 · **Merged PRs**: 276 · **Open PRs**: 15 · **Closed issues**: 998 · **Open issues**: 286 · **Commits**: 4978
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 0 | 1 | 3 | 0 | 2 | 37 |
-| last60d | 2026-10-05 | 0 | 7 | 5 | 2 | 5 | 91 |
-| 90d | 2026-09-05 | 2 | 8 | 5 | 3 | 9 | 138 |
-| last180d | 2026-06-07 | 2 | 11 | 6 | 16 | 28 | 176 |
-| 360d | 2025-12-09 | 8 | 24 | 7 | 47 | 75 | 455 |
-| last720d | 2024-12-14 | 28 | 54 | 9 | 176 | 134 | 1466 |
+| 30d | 2026-11-05 | 0 | 1 | 4 | 0 | 2 | 37 |
+| last60d | 2026-10-06 | 0 | 7 | 6 | 2 | 5 | 91 |
+| 90d | 2026-09-06 | 1 | 8 | 6 | 3 | 9 | 138 |
+| last180d | 2026-06-08 | 2 | 11 | 7 | 16 | 27 | 176 |
+| 360d | 2025-12-10 | 8 | 24 | 8 | 47 | 75 | 455 |
+| last720d | 2024-12-15 | 28 | 54 | 10 | 176 | 134 | 1466 |
 
 ## Release assets
 
@@ -86,4 +86,4 @@ Install metadata for lnav lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T01:51:02Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T09:26:47Z._
