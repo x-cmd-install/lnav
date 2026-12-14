@@ -14,13 +14,13 @@ x install lnav
 
 ## Code insight
 
-Total: **558,895** lines of code across **1034** files in the top 5 languages.
+Total: **559,512** lines of code across **1034** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Cpp | 270,996 | 14,624 | 21,737 | 286 |
-| CHeader | 93,668 | 17,122 | 15,412 | 123 |
-| CppHeader | 86,515 | 22,358 | 15,879 | 335 |
+| Cpp | 271,393 | 14,678 | 21,779 | 286 |
+| CHeader | 93,674 | 17,126 | 15,412 | 123 |
+| CppHeader | 86,567 | 22,442 | 15,891 | 335 |
 | C | 38,588 | 5,440 | 3,320 | 94 |
 | Json | 27,601 | 0 | 1 | 196 |
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.15.0-beta1` (2026-09-05)
-- **Last commit**: 2026-12-12
+- **Last commit**: 2026-12-13
 - **Assets in release**: 7
 
 ## Popularity
 
-- **Stars**: 10,848 · **Forks**: 419 · **Open issues**: 1,284 · **Contributors**: 79
+- **Stars**: 10,851 · **Forks**: 419 · **Open issues**: 1,284 · **Contributors**: 79
 
 ## Totals (cumulative)
 
-- **Releases**: 75 · **Merged PRs**: 276 · **Open PRs**: 15 · **Closed issues**: 998 · **Open issues**: 286 · **Commits**: 4994
+- **Releases**: 75 · **Merged PRs**: 276 · **Open PRs**: 14 · **Closed issues**: 998 · **Open issues**: 286 · **Commits**: 4998
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 0 | 0 | 4 | 0 | 2 | 35 |
-| last60d | 2026-10-14 | 0 | 6 | 6 | 2 | 4 | 97 |
-| 90d | 2026-09-14 | 1 | 8 | 6 | 2 | 6 | 135 |
-| last180d | 2026-06-16 | 2 | 11 | 7 | 16 | 25 | 192 |
-| 360d | 2025-12-18 | 8 | 22 | 7 | 46 | 74 | 462 |
-| last720d | 2024-12-23 | 28 | 54 | 10 | 175 | 133 | 1447 |
+| 30d | 2026-11-14 | 0 | 0 | 3 | 0 | 2 | 39 |
+| last60d | 2026-10-15 | 0 | 6 | 5 | 2 | 4 | 101 |
+| 90d | 2026-09-15 | 1 | 8 | 5 | 2 | 6 | 139 |
+| last180d | 2026-06-17 | 2 | 11 | 6 | 16 | 25 | 196 |
+| 360d | 2025-12-19 | 8 | 22 | 6 | 46 | 74 | 466 |
+| last720d | 2024-12-24 | 28 | 54 | 9 | 175 | 133 | 1451 |
 
 ## Release assets
 
@@ -86,4 +86,4 @@ Install metadata for lnav lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T14:03:26Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T16:24:43Z._
