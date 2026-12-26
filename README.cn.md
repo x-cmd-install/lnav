@@ -48,7 +48,7 @@ x install lnav
 
 ## 流行度
 
-- **Star**: 10,869 · **Fork**: 419 · **开放 issue**: 1,288 · **贡献者**: 81
+- **Star**: 10,868 · **Fork**: 419 · **开放 issue**: 1,288 · **贡献者**: 81
 
 ## 累计统计
 
@@ -58,12 +58,12 @@ x install lnav
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 0 | 4 | 2 | 2 | 3 | 55 |
-| last60d | 2026-10-26 | 0 | 6 | 2 | 2 | 6 | 111 |
-| 90d | 2026-09-26 | 1 | 11 | 4 | 4 | 7 | 154 |
-| last180d | 2026-06-28 | 2 | 15 | 5 | 18 | 27 | 223 |
-| 360d | 2025-12-30 | 8 | 26 | 5 | 50 | 73 | 493 |
-| last720d | 2025-01-04 | 28 | 54 | 8 | 183 | 129 | 1459 |
+| 30d | 2026-11-26 | 0 | 4 | 2 | 2 | 3 | 55 |
+| last60d | 2026-10-27 | 0 | 6 | 2 | 2 | 6 | 111 |
+| 90d | 2026-09-27 | 1 | 11 | 4 | 4 | 7 | 154 |
+| last180d | 2026-06-29 | 2 | 15 | 5 | 17 | 26 | 223 |
+| 360d | 2025-12-31 | 8 | 26 | 5 | 50 | 73 | 493 |
+| last720d | 2025-01-05 | 28 | 54 | 8 | 183 | 129 | 1458 |
 
 ## Release 资产
 
@@ -77,6 +77,25 @@ x install lnav
 | [lnav-0.14.1.tar.bz2](https://github.com/tstack/lnav/releases/download/v0.14.1/lnav-0.14.1.tar.bz2) | 3.8 MiB | `other` |
 | [lnav-0.14.1.tar.gz](https://github.com/tstack/lnav/releases/download/v0.14.1/lnav-0.14.1.tar.gz) | 4.6 MiB | `native/unknown` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/lnav) 上共有 **106** 个发行版报告此项目。**24** 个 ✅ 已是最新上游版本，**77** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `0.13.2` | ⚠️ outdated |
+| Debian 14 | `0.13.2` | ⚠️ outdated |
+| Debian 13 | `0.12.4` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `0.13.2` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `0.11.2` | ⚠️ outdated |
+| Arch | `0.14.1` | ✅ latest |
+| Homebrew | `0.14.1` | ✅ latest |
+| Fedora rawhide | `0.14.1` | ✅ latest |
+| Nix unstable | `0.14.1` | ✅ latest |
+| Void | `0.14.1` | ✅ latest |
+| Alpine edge | `0.14.1` | ✅ latest |
+| openSUSE Tumbleweed | `0.14.1` | ✅ latest |
+
 ## 改进这些数据
 
 lnav 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `lnav` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -86,4 +105,4 @@ lnav 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261225.yml` · 2026-12-25T07:30:42Z._
+_数据快照: `data/card/261226.yml` · 2026-12-26T06:49:42Z._
