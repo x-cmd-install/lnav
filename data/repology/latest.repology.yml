@@ -1,3 +1,14 @@
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: lnav
+  binname: lnav
+  visiblename: lnav
+  version: 0.14.1
+  origversion: 0.14.1-1
+  status: newest
+  summary: A curses-based tool for viewing and analyzing log files
+  licenses:
+    - custom:BSD
 - repo: raspbian_testing
   subrepo: main
   srcname: lnav
@@ -6,71 +17,6 @@
   visiblename: lnav
   version: 0.13.2
   origversion: 0.13.2-2
-  status: outdated
-  maintainers:
-    - carnil@debian.org
-  categories:
-    - misc
-- repo: kali_rolling
-  subrepo: main
-  srcname: lnav
-  binnames:
-    - lnav
-  visiblename: lnav
-  version: 0.13.2
-  origversion: 0.13.2-2
-  status: outdated
-  maintainers:
-    - carnil@debian.org
-  categories:
-    - misc
-- repo: pureos_byzantium
-  subrepo: byzantium/main
-  srcname: lnav
-  binnames:
-    - lnav
-  visiblename: lnav
-  version: 0.9.0
-  origversion: 0.9.0-1
-  status: outdated
-  maintainers:
-    - carnil@debian.org
-  categories:
-    - admin
-- repo: pureos_landing
-  subrepo: landing/main
-  srcname: lnav
-  binnames:
-    - lnav
-  visiblename: lnav
-  version: 0.12.4
-  origversion: 0.12.4-1+deb13u1
-  status: outdated
-  maintainers:
-    - carnil@debian.org
-  categories:
-    - admin
-- repo: raspbian_oldstable
-  subrepo: main
-  srcname: lnav
-  binnames:
-    - lnav
-  visiblename: lnav
-  version: 0.11.1
-  origversion: 0.11.1-3
-  status: outdated
-  maintainers:
-    - carnil@debian.org
-  categories:
-    - misc
-- repo: raspbian_stable
-  subrepo: main
-  srcname: lnav
-  binnames:
-    - lnav
-  visiblename: lnav
-  version: 0.12.4
-  origversion: 0.12.4-1+deb13u1
   status: outdated
   maintainers:
     - carnil@debian.org
@@ -425,6 +371,18 @@
     - carnil@debian.org
   categories:
     - misc
+- repo: opensuse_leap_15_5
+  subrepo: main/oss
+  srcname: lnav
+  visiblename: lnav
+  version: 0.11.1
+  origversion: 0.11.1-bp155.1.6
+  status: outdated
+  summary: Logfile Navigator
+  licenses:
+    - BSD-2-Clause
+  categories:
+    - System/Monitoring
 - repo: debian_13
   subrepo: trixie/main
   srcname: lnav
@@ -527,13 +485,6 @@
     - BSD
   categories:
     - Unspecified
-- repo: homebrew
-  srcname: lnav
-  visiblename: lnav
-  version: 0.14.1
-  origversion: null
-  status: newest
-  summary: Curses-based tool for viewing and analyzing log files
 - repo: epel_10
   srcname: lnav
   binnames:
@@ -701,10 +652,30 @@
 - repo: homebrew
   srcname: lnav
   visiblename: lnav
+  version: 0.14.1
+  origversion: null
+  status: newest
+  summary: Curses-based tool for viewing and analyzing log files
+- repo: homebrew
+  srcname: lnav
+  visiblename: lnav
   version: HEAD
   origversion: null
   status: rolling
   summary: Curses-based tool for viewing and analyzing log files
+- repo: kali_rolling
+  subrepo: main
+  srcname: lnav
+  binnames:
+    - lnav
+  visiblename: lnav
+  version: 0.13.2
+  origversion: 0.13.2-2
+  status: outdated
+  maintainers:
+    - carnil@debian.org
+  categories:
+    - misc
 - repo: liguros_stable
   srcname: app-admin/lnav
   visiblename: app-admin/lnav
@@ -809,17 +780,6 @@
   summary: A curses-based tool for viewing and analyzing log files
   licenses:
     - custom:BSD
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: lnav
-  binname: lnav
-  visiblename: lnav
-  version: 0.14.1
-  origversion: 0.14.1-1
-  status: newest
-  summary: A curses-based tool for viewing and analyzing log files
-  licenses:
-    - custom:BSD
 - repo: nix_stable_24_05
   srcname: lnav
   visiblename: lnav
@@ -881,18 +841,6 @@
     - pcasaretto@gmail.com
   licenses:
     - BSD-2-Clause
-- repo: pkgsrc_current
-  srcname: sysutils/lnav
-  binname: lnav
-  visiblename: sysutils/lnav
-  version: 0.11.1
-  origversion: 0.11.1nb22
-  status: outdated
-  summary: Log file navigator, an enhanced log viewer
-  maintainers:
-    - pkgsrc-users@netbsd.org
-  categories:
-    - sysutils
 - repo: nix_stable_26_11
   srcname: lnav
   visiblename: lnav
@@ -989,18 +937,6 @@
   subrepo: main/oss
   srcname: lnav
   visiblename: lnav
-  version: 0.11.1
-  origversion: 0.11.1-bp155.1.6
-  status: outdated
-  summary: Logfile Navigator
-  licenses:
-    - BSD-2-Clause
-  categories:
-    - System/Monitoring
-- repo: opensuse_leap_15_5
-  subrepo: main/oss
-  srcname: lnav
-  visiblename: lnav
   version: 0.8.5
   origversion: 0.8.5-bp155.2.10
   status: legacy
@@ -1030,7 +966,7 @@
     - lnav-debugsource
   visiblename: lnav
   version: 0.14.1
-  origversion: 0.14.1-1.1
+  origversion: 0.14.1-1.2
   status: newest
   summary: Logfile Navigator
   licenses:
@@ -1051,7 +987,7 @@
   categories:
     - misc
 - repo: parrot
-  subrepo: parrot-updates/main
+  subrepo: parrot/main
   srcname: lnav
   binnames:
     - lnav
@@ -1064,7 +1000,7 @@
   categories:
     - misc
 - repo: parrot
-  subrepo: parrot/main
+  subrepo: parrot-updates/main
   srcname: lnav
   binnames:
     - lnav
@@ -1109,12 +1045,76 @@
     - pkgsrc-users@netbsd.org
   categories:
     - sysutils
+- repo: pkgsrc_current
+  srcname: sysutils/lnav
+  binname: lnav
+  visiblename: sysutils/lnav
+  version: 0.11.1
+  origversion: 0.11.1nb24
+  status: outdated
+  summary: Log file navigator, an enhanced log viewer
+  maintainers:
+    - pkgsrc-users@netbsd.org
+  categories:
+    - sysutils
 - repo: pld
   srcname: lnav
   visiblename: lnav
   version: 0.14.0
   origversion: 0.14.0-1
   status: outdated
+- repo: pureos_byzantium
+  subrepo: byzantium/main
+  srcname: lnav
+  binnames:
+    - lnav
+  visiblename: lnav
+  version: 0.9.0
+  origversion: 0.9.0-1
+  status: outdated
+  maintainers:
+    - carnil@debian.org
+  categories:
+    - admin
+- repo: pureos_landing
+  subrepo: landing/main
+  srcname: lnav
+  binnames:
+    - lnav
+  visiblename: lnav
+  version: 0.12.4
+  origversion: 0.12.4-1+deb13u1
+  status: outdated
+  maintainers:
+    - carnil@debian.org
+  categories:
+    - admin
+- repo: raspbian_oldstable
+  subrepo: main
+  srcname: lnav
+  binnames:
+    - lnav
+  visiblename: lnav
+  version: 0.11.1
+  origversion: 0.11.1-3
+  status: outdated
+  maintainers:
+    - carnil@debian.org
+  categories:
+    - misc
+- repo: raspbian_stable
+  subrepo: main
+  srcname: lnav
+  binnames:
+    - lnav
+  visiblename: lnav
+  version: 0.12.4
+  origversion: 0.12.4-1+deb13u1
+  status: outdated
+  maintainers:
+    - carnil@debian.org
+  categories:
+    - misc
 - repo: rosa_2019_1
   subrepo: contrib/release
   srcname: lnav
@@ -1321,6 +1321,30 @@
     - carnil@debian.org
   categories:
     - universe/misc
+- repo: vaur
+  srcname: lnav-bin
+  binname: lnav-bin
+  visiblename: lnav-bin
+  version: 0.14.1
+  origversion: 0.14.1-1
+  status: newest
+  summary: A terminal log file viewer and analyzer (upstream static musl build)
+  maintainers:
+    - czyt@aur
+  licenses:
+    - BSD-2-Clause
+- repo: vaur
+  srcname: lnav-git
+  binname: lnav-git
+  visiblename: lnav-git
+  version: 0.13.0.beta4.r19.gcdf0cd6
+  origversion: 0.13.0.beta4.r19.gcdf0cd6-1
+  status: rolling
+  summary: A curses-based tool for viewing and analyzing log files
+  maintainers:
+    - willemw@aur
+  licenses:
+    - BSD-2-Clause
 - repo: void_x86_64
   subrepo: x86_64
   srcname: lnav
@@ -1334,12 +1358,3 @@
     - leah@vuxu.org
   licenses:
     - BSD-2-Clause
-- repo: wikidata
-  srcname: Q62852144
-  visiblename: lnav
-  version: 0.14.1
-  origversion: null
-  status: newest
-  summary: Console log file navigator
-  licenses:
-    - 2-clause BSD License
